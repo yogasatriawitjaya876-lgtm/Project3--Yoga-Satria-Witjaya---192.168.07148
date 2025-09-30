@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Konsultasi kampus Udinus</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f6f8;
+    }
+    header {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #003366;
+      padding: 0.5rem;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 800px;
+      margin: 2rem auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #004080;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    label {
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+    input, textarea, select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      background: #004080;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0066cc;
+    }
+    footer {
+      text-align: center;
+      background: #003366;
+      color: white;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Layanan Konsultasi Kampus</h1>
+    <p>Tempat untuk bertanya dan mendapatkan solusi akademik maupun administrasi</p>
+  </header>
+
+  <nav>
+    <a href="#">Beranda</a>
+    <a href="#konsultasi">Konsultasi</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <main id="konsultasi">
+    <h2>Formulir Konsultasi</h2>
+    <p>Silakan isi form berikut untuk mengajukan pertanyaan atau konsultasi:</p>
+    <form>
+      <label for="nama">Nama Lengkap</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+
+```
+  <label for="email">Email Kampus</label>
+  <input type="email" id="email" name="email" placeholder="nama@student.udinus.ac.id" required>
+
+  <label for="jurusan">Jurusan</label>
+  <select id="jurusan" name="jurusan">
+    <option>-- Pilih Jurusan --</option>
+    <option>Teknik Informatika</option>
+    <option>Sistem Informasi</option>
+    <option>Manajemen</option>
+    <option>Akuntansi</option>
+  </select>
+
+  <label for="pesan">Pertanyaan / Konsultasi</label>
+  <textarea id="pesan" name="pesan" rows="5" placeholder="Tuliskan pertanyaan Anda..." required></textarea>
+
+  <button type="submit">Kirim Konsultasi</button>
+</form>
+```
+
+  </main>
+
+  <footer id="kontak">
+    <p>&copy; 2025 Konsultasi Kampusn Udinus | Email: konsultasisekretariat@dinus.id</p>
+  </footer>
+
+</body>
+</html>

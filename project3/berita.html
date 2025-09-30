@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Berita Terbaru</title>
+<button type="button" class="btn btn-secondary btn-sm">Kembali</button>
+    <style>
+        :root {
+            --primary: #005aa7;
+            --muted: #666
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            color: #222;
+            line-height: 1.5;
+            background: #f5f7fa
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block
+        }
+
+        header {
+            background: linear-gradient(90deg, #0a63a7 0%, #0067b3 100%);
+            color: #fff;
+            padding: 20px 0
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 16px
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 26px
+        }
+
+        main {
+            padding: 28px 0
+        }
+
+        .articles {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover
+        }
+
+        .card-content {
+            padding: 14px
+        }
+
+        .card .meta {
+            font-size: 13px;
+            color: var(--muted);
+            margin-bottom: 6px
+        }
+
+        .card h3 {
+            margin: 0 0 8px 0;
+            font-size: 18px
+        }
+
+        .excerpt {
+            color: #444;
+            font-size: 14px
+        }
+
+        .readmore {
+            margin-top: 10px;
+            display: inline-block;
+            font-weight: 600;
+            color: var(--primary)
+        }
+
+        .pagination {
+            display: flex;
+            gap: 8px;
+            margin-top: 20px;
+            justify-content: center
+        }
+
+        .pagination a {
+            padding: 8px 12px;
+            background: #f6f8fb;
+            border-radius: 6px;
+            color: #222
+        }
+
+        footer {
+            background: #f7f9fb;
+            padding: 18px 0;
+            margin-top: 28px;
+            text-align: center;
+            font-size: 14px;
+            color: var(--muted)
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Berita Terbaru</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="articles">
+            <article class="card">
+                <img src="foto\Enam-Mahasiswa-Teknik-Informatika-Berhasil-Tembus-Jurnal-Internasional-Scopus-400x250.jpg"
+                    alt="Berita 1">
+                <div class="card-content">
+                    <div class="meta">oleh Humas • 29 Sep 2025</div>
+                    <h3>Mahasiswa UDINUS Berhasil Tembus Jurnal Inteernasional</h3>
+                    <p class="excerpt">EnamM ahasiswa-Teknik Informatika-Berhasil Tembus-Jurnal Internasional Scopus 
+                        bagi pembaca.</p>
+                    <a class="readmore" href="#">Baca selengkapnya »</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="foto\Nurisa-Dian-Ashrifah-Manajemen-B11.2025.09337-400x250.jpeg" alt="Berita 2">
+                <div class="card-content">
+                    <div class="meta">oleh Humas • 28 Sep 2025</div>
+                    <h3>4 Medali Sekaligus di Sumbangkan Atlet Panahan Udinus Nurisa pada Perhelatan Pomnas XIX Jateng 2025</h3>
+                    <p class="excerpt">Nurisa-Dian-Ashrifah-Manajemen.</p>
+                    <a class="readmore" href="#">Baca selengkapnya »</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="foto\Tampil-Sebagai-Tuan-Rumah-POMNAS-XIX-2025-Cabor-Taekwondo-Atlet-Udinus-Berhasil-Sumbangkan-4-Medali-untuk-Jateng-1-400x250.jpeg"
+                    alt="Berita 3">
+                <div class="card-content">
+                    <div class="meta">oleh Humas • 27 Sep 2025</div>
+                    <h3>Tampil Sebagai Tuan Rumah POMNAS XIX 2025 Cabor Taekwondo, Atlet Udinus Berhasil Sumbangkan 4 Medali untuk Jateng</h3>
+                    <p class="excerpt">Atlet Taekwondo dari Universitas Dian Nuswantoro (Udinus) berhasil sumbangkan 4 medali di ajang Pekan Olahraga Mahasiswa Nasional (POMNAS) XIX 2025. Pada ajang bergengsi ini, mahasiswa Udinus mewakili kontingen Jawa Tengah,<br>
+                         yang bertanding pada kategori Kyorugi dan Poomsae.</p>
+                    <a class="readmore" href="#">Baca selengkapnya »</a>
+                </div>
+            </article>
+        </div>
+
+        <div class="pagination">
+            <a href="#">« Sebelumnya</a>
+            <a href="#">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">Berikutnya »</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">Copyright © 2025 Universitas Udinus Clone By YogaSw</div>
+    </footer>
+</body>
+
+</html>
